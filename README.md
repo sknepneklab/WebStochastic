@@ -2,6 +2,8 @@
 
 Where will a small bead in water be in a minute? Nobody can say. But where a thousand of them will be follows a law. This is a page to explore random motion in the browser, called **Noise Explorer**. The equations are solved in C++, compiled to WebAssembly.
 
+**Open the page: <https://sknepneklab.github.io/WebStochastic/>**
+
 Everything is calculated twice: with many beads that move at random (stochastic differential equations), and with the Fokker–Planck equation for their density. Both are on screen, on top of each other.
 
 ## What it does
